@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="22cm"
+   height="11cm"
+   viewBox="540 560 432 219"
+   version="1.1"
+   id="svg221"
+   sodipodi:docname="Gated_Recurrent_Unit,_base_type.svg"
+   inkscape:version="0.92.2 5c3e80d, 2017-08-06">
+  <metadata
+     id="metadata225">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1600"
+     inkscape:window-height="871"
+     id="namedview223"
+     showgrid="false"
+     inkscape:zoom="1.4431818"
+     inkscape:cx="472.75015"
+     inkscape:cy="182.96498"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg221" />
+  <defs
+     id="defs2" />
+  <rect
+     id="rect4"
+     ry="20"
+     rx="20"
+     height="144.963"
+     width="300"
+     y="600"
+     x="600"
+     style="fill:#b9ffa8;fill-opacity:1;stroke:#22aa39;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+  <g
+     id="g12">
+    <line
+       id="line6"
+       y2="620"
+       x2="935.52802"
+       y1="620"
+       x1="590"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline8"
+       points="585,615 590,620 585,625 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+    <polyline
+       id="polyline10"
+       points="927.764,625 937.764,620 927.764,615 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <text
+     id="text16"
+     y="624"
+     x="540"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan14"
+       y="624"
+       x="540">h[t-1]</tspan>
+  </text>
+  <text
+     id="text20"
+     y="624"
+     x="948"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan18"
+       y="624"
+       x="948">h[t]</tspan>
+  </text>
+  <g
+     id="g30">
+    <line
+       id="line22"
+       y2="620"
+       x2="912.92902"
+       y1="620"
+       x1="900"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path24"
+       d="M 912.929,620 A 7.07107,7.07107 0 0 0 920,612.929"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line26"
+       y2="584.47198"
+       x2="920"
+       y1="612.92902"
+       x1="920"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline28"
+       points="925,592.236 920,582.236 915,592.236 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g40">
+    <line
+       id="line32"
+       y2="672.48499"
+       x2="796"
+       y1="688"
+       x1="796"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path34"
+       d="M 796,672.485 A 8.48528,8.48528 0 0 1 804.485,664"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line36"
+       y2="664"
+       x2="843.52802"
+       y1="664"
+       x1="804.48499"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline38"
+       points="835.764,669 845.764,664 835.764,659 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g50">
+    <line
+       id="line42"
+       y2="728"
+       x2="846"
+       y1="728"
+       x1="704"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path44"
+       d="m 846,728 a 10,10 0 0 0 10,-10"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line46"
+       y2="632.47198"
+       x2="856"
+       y1="718"
+       x1="856"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline48"
+       points="861,640.236 856,630.236 851,640.236 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g58">
+    <circle
+       r="10"
+       id="ellipse52"
+       cy="662.33398"
+       cx="855.38599"
+       style="fill:#ffe19e;fill-opacity:1;stroke:#caa556;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text56"
+       y="666.58398"
+       x="850.26202"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan54"
+         y="666.58398"
+         x="850.26202">×</tspan>
+    </text>
+  </g>
+  <g
+     id="g68">
+    <line
+       id="line60"
+       y2="716"
+       x2="786"
+       y1="716"
+       x1="708"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path62"
+       d="m 786,716 a 10,10 0 0 0 10,-10"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line64"
+       y2="632.47198"
+       x2="796"
+       y1="706"
+       x1="796"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline66"
+       points="801,640.236 796,630.236 791,640.236 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g76">
+    <circle
+       r="10"
+       id="ellipse70"
+       cy="619.33398"
+       cx="795.66602"
+       style="fill:#ffe19e;fill-opacity:1;stroke:#caa556;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text74"
+       y="623.58398"
+       x="790.54199"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan72"
+         y="623.58398"
+         x="790.54199">×</tspan>
+    </text>
+  </g>
+  <g
+     id="g90">
+    <line
+       id="line78"
+       y2="716"
+       x2="728.92902"
+       y1="716"
+       x1="716"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path80"
+       d="M 728.929,716 A 7.07107,7.07107 0 0 0 736,708.929"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line82"
+       y2="674"
+       x2="736"
+       y1="708.92902"
+       x1="736"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path84"
+       d="M 736,674 A 10,10 0 0 0 726,664"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line86"
+       y2="664"
+       x2="704.47198"
+       y1="664"
+       x1="726"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline88"
+       points="712.236,659 702.236,664 712.236,669 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g102">
+    <line
+       id="line92"
+       y2="620"
+       x2="684.92902"
+       y1="620"
+       x1="672"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path94"
+       d="M 684.929,620 A 7.07107,7.07107 0 0 1 692,627.071"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line96"
+       y2="718"
+       x2="692"
+       y1="627.07098"
+       x1="692"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path98"
+       d="m 692,718 a 10,10 0 0 0 10,10"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line100"
+       y2="728"
+       x2="800"
+       y1="728"
+       x1="702"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+  </g>
+  <g
+     id="g114">
+    <line
+       id="line104"
+       y2="620"
+       x2="648.92902"
+       y1="620"
+       x1="636"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path106"
+       d="M 648.929,620 A 7.07107,7.07107 0 0 1 656,627.071"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line108"
+       y2="706"
+       x2="656"
+       y1="627.07098"
+       x1="656"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path110"
+       d="m 656,706 a 10,10 0 0 0 10,10"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line112"
+       y2="716"
+       x2="764"
+       y1="716"
+       x1="666"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+  </g>
+  <g
+     id="g124">
+    <line
+       id="line116"
+       y2="723.07098"
+       x2="656"
+       y1="754"
+       x1="656"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path118"
+       d="M 656,723.071 A 7.07107,7.07107 0 0 1 663.071,716"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line120"
+       y2="716"
+       x2="676"
+       y1="716"
+       x1="663.07098"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <polyline
+       id="polyline122"
+       points="651,759 656,754 661,759 "
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1" />
+  </g>
+  <g
+     id="g132">
+    <circle
+       r="10"
+       id="ellipse126"
+       cy="663.66602"
+       cx="692"
+       style="fill:#ffe19e;fill-opacity:1;stroke:#caa556;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text130"
+       y="667.91602"
+       x="686.87402"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan128"
+         y="667.91602"
+         x="686.87402">×</tspan>
+    </text>
+  </g>
+  <g
+     id="g140">
+    <line
+       id="line134"
+       y2="735.07098"
+       x2="656"
+       y1="748"
+       x1="656"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path136"
+       d="M 656,735.071 A 7.07107,7.07107 0 0 1 663.071,728"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+    <line
+       id="line138"
+       y2="728"
+       x2="700"
+       y1="728"
+       x1="663.07098"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-opacity:1" />
+  </g>
+  <text
+     id="text144"
+     y="776"
+     x="644"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan142"
+       y="776"
+       x="644">x[t]</tspan>
+  </text>
+  <text
+     id="text148"
+     y="572"
+     x="908"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan146"
+       y="572"
+       x="908">ŷ[t]</tspan>
+  </text>
+  <text
+     id="text152"
+     y="676"
+     x="872"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan150"
+       y="676"
+       x="872">ĥ[t]</tspan>
+  </text>
+  <text
+     id="text156"
+     y="676"
+     x="768"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan154"
+       y="676"
+       x="768">z[t]</tspan>
+  </text>
+  <text
+     id="text160"
+     y="656"
+     x="728"
+     style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+     font-size="12.8">
+    <tspan
+       id="tspan158"
+       y="656"
+       x="728">r[t]</tspan>
+  </text>
+  <g
+     id="g186">
+    <rect
+       id="rect180"
+       ry="0"
+       rx="0"
+       height="16"
+       width="40"
+       y="684"
+       x="716"
+       style="fill:#a4bdf1;fill-opacity:1;stroke:#6582bf;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text184"
+       y="696"
+       x="732"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan182"
+         y="696"
+         x="732">σ</tspan>
+    </text>
+  </g>
+  <g
+     id="g194">
+    <rect
+       id="rect188"
+       ry="0"
+       rx="0"
+       height="16"
+       width="40"
+       y="684"
+       x="776"
+       style="fill:#a4bdf1;fill-opacity:1;stroke:#6582bf;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text192"
+       y="696"
+       x="792"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan190"
+         y="696"
+         x="792">σ</tspan>
+    </text>
+  </g>
+  <g
+     id="g202">
+    <rect
+       id="rect196"
+       ry="0"
+       rx="0"
+       height="16"
+       width="40"
+       y="684"
+       x="836"
+       style="fill:#a4bdf1;fill-opacity:1;stroke:#6582bf;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text200"
+       y="695.66602"
+       x="841.66602"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan198"
+         y="695.66602"
+         x="841.66602">tanh</tspan>
+    </text>
+  </g>
+  <g
+     id="g210"
+     transform="matrix(1,0,0,0.908549,0,60.1279)">
+    <ellipse
+       id="ellipse204"
+       ry="10"
+       rx="17"
+       cy="651.54901"
+       cx="795.96698"
+       style="fill:#ffe19e;fill-opacity:1;stroke:#caa556;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text208"
+       y="655.79901"
+       x="789.96698"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan206"
+         y="655.79901"
+         x="789.96698">1-</tspan>
+    </text>
+  </g>
+  <g
+     id="g218">
+    <circle
+       r="10"
+       id="ellipse212"
+       cy="619.66602"
+       cx="855.66602"
+       style="fill:#ffe19e;fill-opacity:1;stroke:#caa556;stroke-width:2;stroke-opacity:1" />
+    <text
+       id="text216"
+       y="623.91602"
+       x="850.54199"
+       style="font-style:normal;font-weight:normal;font-size:12.80000019px;font-family:sans-serif;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none"
+       font-size="12.8">
+      <tspan
+         id="tspan214"
+         y="623.91602"
+         x="850.54199">+</tspan>
+    </text>
+  </g>
+</svg>

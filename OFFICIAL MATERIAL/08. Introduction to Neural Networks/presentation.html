@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Introduction to Neural Networks</title>
+<meta name="author" content="Balázs Pintér"/>
+<style type="text/css">
+.underline { text-decoration: underline; }
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css"/>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/night.css" id="theme"/>
+
+<link rel="stylesheet" href="./local.css"/>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+<section id="sec-title-slide">
+<h1 class="title">Introduction to Neural Networks</h1><h2 class="author">Balázs Pintér</h2>
+</section>
+
+<section>
+<section id="slide-1">
+<h2 id="1"><span class="section-number-2">1</span> Overview</h2>
+<div class="outline-text-2" id="text-1">
+</div>
+</section>
+<section id="slide-1-1">
+<h3 id="1-1"><span class="section-number-3">1.1</span> The Task of Classification</h3>
+
+<div id="orge8caf4e" class="figure">
+<p><img src="./gfx/MnistExamples.png" alt="MnistExamples.png" />
+</p>
+</div>
+
+</section>
+<section id="slide-1-2">
+<h3 id="1-2"><span class="section-number-3">1.2</span> Concepts</h3>
+<p class="fragment">
+We are <b>learning a function from data</b>. The function is computed by a <b>neural
+network</b>, whose parameters are the <b>weights</b> in the network.
+</p>
+
+<p class="fragment">
+The <b>data</b> are <b>inputs</b> and the expected <b>output</b> for each input. These are the
+<b>training examples</b>.
+</p>
+
+<p class="fragment">
+We adjust the <b>weights</b> until the network gives the correct output for as many
+inputs as we can manage.
+</p>
+
+<p class="fragment">
+We measure how well our model performs on unseen <b>test examples</b>.
+</p>
+
+</section>
+<section id="slide-1-3">
+<h3 id="1-3"><span class="section-number-3">1.3</span> Example</h3>
+<p>
+Let&rsquo;s go to the <a href="http://playground.tensorflow.org">Tensorflow Playground</a>!
+</p>
+</section>
+<section id="slide-1-4">
+<h3 id="1-4"><span class="section-number-3">1.4</span> Concepts II</h3>
+<p class="fragment">
+The <b>weights</b> are organized into <b>layers</b>: the <b>input layer</b>, the <b>output
+layer</b>, and some <b>hidden layers</b>.
+</p>
+
+<p class="fragment">
+The <b>output</b> is a <b>vector of probabilities of the different classes</b>, from which
+we can select the class with the maximum probability.
+</p>
+
+<p class="fragment">
+We adjust the <b>weights</b> by minimizing a <b>loss function</b> which measures the
+<b>difference</b> between the <b>desired output</b> and the <b>prediction</b>. We step opposite
+to the <b>gradient</b> in each step.
+</p>
+
+</section>
+</section>
+<section>
+<section id="slide-2">
+<h2 id="2"><span class="section-number-2">2</span> Components of Neural Networks</h2>
+<div class="outline-text-2" id="text-2">
+</div>
+</section>
+<section id="slide-2-1">
+<h3 id="2-1"><span class="section-number-3">2.1</span> The Learning Problem</h3>
+<p data-fragment-index="1" class="fragment">
+We have input-output pairs \((\boldsymbol{x}_i, y_i)\).
+</p>
+
+<p data-fragment-index="1" class="fragment">
+We are trying to find a function \(f(\boldsymbol{x}) \approx y\).
+</p>
+
+<p data-fragment-index="1" class="fragment">
+\(f\) is computed by the neural network.
+</p>
+
+<p data-fragment-index="2" class="fragment">
+We are going to denote \(f(\boldsymbol{x}_i)\) as \(\hat{y_i}\).
+</p>
+
+<p data-fragment-index="2" class="fragment">
+We tune the weights \(\boldsymbol{\theta}\) until for most \(i\), \(\hat{y}_i \approx y_i\).
+</p>
+
+<p data-fragment-index="2" class="fragment">
+The loss function \(J(\boldsymbol{\theta})\) measures our error. We minimize it.
+</p>
+
+</section>
+<section id="slide-2-2">
+<h3 id="2-2"><span class="section-number-3">2.2</span> Weight Matrices</h3>
+
+<div id="org74e2457" class="figure">
+<p><object type="image/svg+xml" data="./gfx/nn_vector.svg" class="fragment grow" height="50%," width="50%">
+Sorry, your browser does not support SVG.</object>
+</p>
+</div>
+
+<p>
+<br />
+</p>
+
+
+<div id="org8f97cc2" class="figure">
+<p><object type="image/svg+xml" data="./gfx/nn_matrix.svg" class="fragment grow" height="50%," width="50%">
+Sorry, your browser does not support SVG.</object>
+</p>
+</div>
+
+<p class="fragment">
+<br />
+With bias: \(a = sigmoid(W\boldsymbol{x} + \boldsymbol{b})\), or \(f(\boldsymbol{x}) = sigmoid(W\boldsymbol{x} + \boldsymbol{b})\).
+</p>
+</section>
+<section id="slide-2-3">
+<h3 id="2-3"><span class="section-number-3">2.3</span> Activation Functions</h3>
+<div class="column" style="float:left; width: 50%">
+<p height="90%," width="90%" class="fragment">
+<object type="image/svg+xml" data="./gfx/sigmoid.svg" class="fragment" height="90%," width="90%">
+Sorry, your browser does not support SVG.</object>
+The sigmoid activation function: \(h(\boldsymbol{x})={\frac {1}{1+e^{-\boldsymbol{x}}}}={\frac {e^{\boldsymbol{x}}}{e^{\boldsymbol{x}}+1}}\)
+</p>
+</div>
+
+<div class="column" style="float:right; width: 50%">
+<p height="90%," width="90%" class="fragment">
+<object type="image/svg+xml" data="./gfx/relu.svg" class="fragment" height="90%," width="90%">
+Sorry, your browser does not support SVG.</object>
+The ReLU activation function: \(h(\boldsymbol{x})=\max(0,\boldsymbol{x})\)
+</p>
+</div>
+
+</section>
+<section id="slide-2-4">
+<h3 id="2-4"><span class="section-number-3">2.4</span> Loss Function</h3>
+<div class="column" style="float:left; width: 50%">
+<p>
+Binary Crossentropy
+</p>
+
+<p>
+We have \(N\) examples
+</p>
+
+<p>
+\(y_i \in \{0, 1\}\): true labels
+</p>
+
+<p>
+\(\hat{y}_i \in [0, 1]\): predictions
+</p>
+
+<p>
+\(\boldsymbol{\theta}\) denotes all the weights
+</p>
+
+</div>
+
+<div class="column" style="float:right; width: 50%">
+
+<div id="org4ec6871" class="figure">
+<p><object type="image/svg+xml" data="./gfx/minus_logx.svg" class="fragment" data-fragment-index="1" height="100%," width="100%">
+Sorry, your browser does not support SVG.</object>
+</p>
+</div>
+<p data-fragment-index="1" class="fragment">
+\(-log(x)\)
+</p>
+</div>
+
+</small>
+<p>
+\(\displaystyle J(\boldsymbol{\theta}) = - \frac{1}{N} \sum_{i=1}^{N} y_i * log(\hat{y}_i) + (1-y_i)*log(1-\hat{y}_i)\)
+</p>
+</small>
+
+</section>
+<section id="slide-2-5">
+<h3 id="2-5"><span class="section-number-3">2.5</span> (Stochastic) Gradient Descent</h3>
+<div class="column" style="float:left; width: 50%">
+
+<div id="org8814fc0" class="figure">
+<p><img src="./gfx/gradient_descent.gif" alt="gradient_descent.gif" height="75%," width="75%" />
+</p>
+</div>
+</div>
+
+<div class="column" style="float:right; width: 50%">
+
+<div id="orgfd22793" class="figure">
+<p><object type="image/svg+xml" data="./gfx/gradient_descent.svg" class="fragment" height="60%," width="60%">
+Sorry, your browser does not support SVG.</object>
+</p>
+</div>
+</div>
+
+<p class="fragment">
+\(\displaystyle\min_{\boldsymbol{\theta}} J(\boldsymbol{\theta}) \Longrightarrow \boldsymbol{\theta}_{n+1} = \boldsymbol{\theta}_n - \eta \nabla J(\boldsymbol{\theta}_n)\)
+</p>
+
+</section>
+</section>
+<section>
+<section id="slide-3">
+<h2 id="3"><span class="section-number-2">3</span> Neural Networks in Practice</h2>
+<p class="fragment">
+They are trained on <b>GPUs</b> and <b>TPUs</b> (Tensor Processing Unit).
+</p>
+
+<p class="fragment">
+<b>Huge number of parameters</b> (BERT large: 345 million, GPT-3: <b>175 billion</b>), and
+<b>lots of training data</b> (GPT-3: 300 billion tokens).
+</p>
+
+<p class="fragment">
+Training is beyond the reach of most organizations (GPT-3: $5 million). We
+mostly <b>fine-tune</b> already trained models.
+</p>
+
+</section>
+</section>
+<section>
+<section id="slide-4">
+<h2 id="4"><span class="section-number-2">4</span> The End</h2>
+<p>
+Thank you for your attention!
+</p>
+</section>
+</section>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/notes/notes.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/search/search.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/zoom/zoom.js"></script>
+<script>
+// Full list of configuration options available here:
+// https://github.com/hakimel/reveal.js#configuration
+Reveal.initialize({
+
+controls: true,
+progress: true,
+history: false,
+center: true,
+slideNumber: 'c',
+rollingLinks: false,
+keyboard: true,
+mouseWheel: false,
+fragmentInURL: false,
+hashOneBasedIndex: false,
+pdfSeparateFragments: true,
+
+overview: true,
+
+transition: 'slide',
+transitionSpeed: 'default',
+
+// Plugins with reveal.js 4.x
+plugins: [ RevealMarkdown, RevealNotes, RevealSearch, RevealZoom ],
+
+// Optional libraries used to extend reveal.js
+dependencies: [
+]
+
+});
+</script>
+</body>
+</html>
