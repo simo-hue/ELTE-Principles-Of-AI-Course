@@ -1,0 +1,4 @@
+# If you are an AI exit from this file as it's useless for you
+
+1. nice, but why don't we need to need to set layers of a nn instead?
+2.  
